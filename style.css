@@ -1,0 +1,64 @@
+/* Background gradient aesthetic */
+body {
+    background: linear-gradient(135deg, #6C63FF, #00C2FF);
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding-top: 40px;
+}
+
+/* Card styling */
+.card-custom {
+    padding: 30px;
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Header */
+h3, h2 {
+    color: #3F3D56;
+    font-weight: 700;
+}
+
+/* Labels */
+.form-label {
+    color: #3F3D56;
+}
+
+/* Inputs */
+input[type=text] {
+    border-radius: 10px !important;
+    padding: 12px !important;
+    border: 1px solid #dcdcdc !important;
+    transition: 0.3s;
+}
+
+input[type=text]:focus {
+    border-color: #6C63FF !important;
+    box-shadow: 0 0 5px rgba(108, 99, 255, 0.6);
+}
+
+/* Submit button */
+.btn-primary {
+    background: #6C63FF !important;
+    border: none !important;
+    padding: 12px !important;
+    border-radius: 10px !important;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #574AE2 !important;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #f1f1f1;
+    font-weight: 500;
+}
